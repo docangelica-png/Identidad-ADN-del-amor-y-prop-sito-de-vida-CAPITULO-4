@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Taller Práctico – Capítulo 4: Identidad, ADN del Amor y Propósito de Vida</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 28px 14px; background: linear-gradient(180deg, #b8daf8 0%, #e4f1fc 50%, #fbe8c4 100%); font-family: Georgia, serif; color: #0f2547; display: flex; justify-content: center; }
+  .hoja { background: linear-gradient(180deg, #ffffff 0%, #f5faff 70%, #fffaf0 100%); max-width: 740px; width: 100%; padding: 38px 32px; border-radius: 22px; border: 2.5px solid #d4af37; box-shadow: 0 18px 45px rgba(15,37,71,0.16), inset 0 0 0 5px #ffffff, inset 0 0 0 7px #1d5ca8; }
+  .barra { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 18px; padding-bottom: 12px; border-bottom: 1.5px solid #c5ddf5; }
+  .cap { font-size: 12px; font-weight: bold; color: #1d5ca8; letter-spacing: 1.5px; }
+  .barra input { border: 1.5px solid #2b74c7; border-radius: 20px; padding: 7px 14px; font-family: Georgia, serif; font-size: 13.5px; width: 225px; outline: none; background: #eef6ff; color: #0f2547; }
+  .cabecera { text-align: center; margin-bottom: 26px; }
+  .sello { display: inline-block; padding: 5px 18px; border-radius: 30px; background: linear-gradient(135deg, #dcecfb, #fff3d1); border: 1.5px solid #d4af37; color: #0f2547; font-size: 11.5px; letter-spacing: 2px; font-weight: bold; }
+  h1 { font-size: 32px; color: #0f2547; margin: 10px 0 6px 0; line-height: 1.2; }
+  .linea-oro { width: 130px; height: 2px; background: linear-gradient(90deg, transparent, #d4af37, transparent); margin: 10px auto 12px auto; }
+  .saludo { font-size: 16.5px; color: #9e6b23; font-weight: bold; margin: 6px 0; }
+  .intro { font-size: 15px; color: #264269; font-style: italic; line-height: 1.5; margin: 0 auto; max-width: 530px; }
+  .tarjeta { background: #eef6ff; border: 1.5px solid #9ec2e8; border-radius: 15px; padding: 18px 20px; margin-bottom: 16px; transition: all 0.3s ease; }
+  .tarjeta:focus-within { border-color: #d4af37; background: #ffffff; box-shadow: 0 0 22px rgba(29,92,168,0.28); transform: translateY(-2px); }
+  .tit { display: flex; align-items: flex-start; gap: 12px; font-weight: bold; font-size: 16px; color: #0f2547; margin-bottom: 10px; line-height: 1.45; }
+  .num { width: 30px; height: 30px; border-radius: 50%; background: #1d5ca8; border: 1.5px solid #d4af37; color: #fff; display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 14px; }
+  .opciones-fuerza { display: flex; gap: 12px; margin-bottom: 12px; flex-wrap: wrap; }
+  .btn-fuerza { flex: 1; min-width: 140px; padding: 10px 14px; border-radius: 14px; border: 1.5px solid #9ec2e8; background: #ffffff; font-family: Georgia, serif; font-size: 14.5px; font-weight: bold; color: #0f2547; cursor: pointer; transition: 0.3s; text-align: center; }
+  .btn-fuerza:hover { border-color: #d4af37; }
+  .btn-fuerza.amor-activo { background: radial-gradient(circle, #ffffff 10%, #ffe066 70%, #f5b915 100%); border: 2px solid #d48806; box-shadow: 0 0 20px rgba(255, 215, 0, 0.75); transform: scale(1.03); }
+  .btn-fuerza.miedo-activo { background: #dce8f7; border: 2px solid #1d5ca8; box-shadow: 0 0 15px rgba(29, 92, 168, 0.35); transform: scale(1.03); }
+  textarea { width: 100%; min-height: 75px; padding: 11px 14px; border-radius: 10px; border: 1.5px solid #9ec2e8; background: #ffffff; font-family: Georgia, serif; font-size: 15px; color: #0f2547; line-height: 1.55; outline: none; resize: vertical; }
+  textarea:focus { border-color: #d4af37; box-shadow: 0 0 12px rgba(212,175,55,0.4); }
+  .cierre { text-align: center; font-style: italic; color: #0f2547; font-size: 15.5px; margin: 24px auto 14px auto; padding-top: 14px; border-top: 1.5px solid #c5ddf5; max-width: 540px; }
+  .pie { text-align: center; margin-top: 18px; }
+  .btn { background: linear-gradient(135deg, #1d5ca8, #0f2547); color: #fff; border: 1.5px solid #d4af37; padding: 14px 30px; font-family: Georgia, serif; font-size: 15.5px; font-weight: bold; border-radius: 40px; cursor: pointer; box-shadow: 0 6px 20px rgba(15,37,71,0.28); }
+  .btn:hover { transform: scale(1.03); box-shadow: 0 8px 25px rgba(212,175,55,0.55); }
+  .volver { font-size: 13px; color: #4b6587; margin-top: 10px; font-style: italic; }
+  .chispa { position: fixed; pointer-events: none; font-size: 22px; animation: volar 1.1s ease-out forwards; z-index: 9999; }
+  @keyframes volar { 0% { transform: translate(0,0) scale(0.5); opacity: 1; } 100% { transform: translate(var(--x), var(--y)) scale(1.4); opacity: 0; } }
+  @media print { body { background: #fff; padding: 0; } .hoja { box-shadow: none; } .pie { display: none; } .barra input { border: none; font-weight: bold; } }
+</style>
+</head>
+<body>
+<div class="hoja">
+  <div class="barra">
+    <div class="cap">✦ CAPÍTULO 4 • TALLER PRÁCTICO</div>
+    <input type="text" id="nom" placeholder="Escribe tu nombre aquí..." oninput="saludar()">
+  </div>
+  <div class="cabecera">
+    <div class="sello">✦ TALLER PRÁCTICO • CAPÍTULO 4 ✦</div>
+    <h1>Identidad, ADN del Amor y Propósito de Vida</h1>
+    <div class="linea-oro"></div>
+    <div class="saludo" id="sal"></div>
+    <p class="intro">Tómate un momento de conexión interior para responder estas cinco preguntas sobre tu esencia y tu propósito:</p>
+  </div>
+
+  <div class="tarjeta">
+    <div class="tit"><div class="num">1</div>¿Qué hago bien?</div>
+    <textarea placeholder="Escribe aquí tu reflexión..."></textarea>
+  </div>
+
+  <div class="tarjeta">
+    <div class="tit"><div class="num">2</div>¿Qué cualidades ven otras personas en mí?</div>
+    <textarea placeholder="Escribe aquí tu reflexión..."></textarea>
+  </div>
+
+  <div class="tarjeta">
+    <div class="tit"><div class="num">3</div>¿Qué habilidades he adquirido con mis experiencias?</div>
+    <textarea placeholder="Escribe aquí tu reflexión..."></textarea>
+  </div>
+
+  <div class="tarjeta">
+    <div class="tit"><div class="num">4</div>¿Qué puedo aportar a los demás?</div>
+    <textarea placeholder="Escribe aquí tu reflexión..."></textarea>
+  </div>
+
+  <div class="tarjeta">
+    <div class="tit"><div class="num">5</div>¿Qué fuerza está moviendo hoy mi vida: el amor o el miedo, y qué puedo cambiar para actuar desde el amor?</div>
+    <div class="opciones-fuerza">
+      <button type="button" class="btn-fuerza" id="btn-amor" onclick="elegirFuerza('amor', event)">💛 Hoy me mueve el Amor</button>
+      <button type="button" class="btn-fuerza" id="btn-miedo" onclick="elegirFuerza('miedo', event)">🌫️ Hoy reconozco el Miedo</button>
+    </div>
+    <textarea id="resp5" placeholder="Escribe qué puedes cambiar para actuar desde el amor..."></textarea>
+  </div>
+
+  <div class="cierre">“Cuando vives desde el ADN del Amor, tus talentos encuentran su propósito más alto.”</div>
+
+  <div class="pie">
+    <button type="button" class="btn" onclick="guardar(event)">✨ Finalizar y Guardar en PDF ✨</button>
+    <div class="volver">Cuando termines, cierra esta ventana para volver a tu libro.</div>
+  </div>
+</div>
+<script>
+  function saludar() {
+    var n = document.getElementById('nom').value.trim();
+    document.getElementById('sal').textContent = n ? 'Bienvenido(a) a tu propósito de vida, ' + n : '';
+  }
+  function elegirFuerza(tipo, e) {
+    var bAmor = document.getElementById('btn-amor');
+    var bMiedo = document.getElementById('btn-miedo');
+    bAmor.classList.remove('amor-activo');
+    bMiedo.classList.remove('miedo-activo');
+    if (tipo === 'amor') {
+      bAmor.classList.add('amor-activo');
+      brillo(e);
+    } else {
+      bMiedo.classList.add('miedo-activo');
+    }
+  }
+  function brillo(e) {
+    var ic = ['✨','💛','⭐','✦'];
+    for (var i = 0; i < 22; i++) {
+      var s = document.createElement('div'); s.className = 'chispa';
+      s.textContent = ic[i % 4]; s.style.left = e.clientX + 'px'; s.style.top = e.clientY + 'px';
+      var a = Math.random() * 6.28, d = 55 + Math.random() * 125;
+      s.style.setProperty('--x', Math.cos(a) * d + 'px'); s.style.setProperty('--y', Math.sin(a) * d + 'px');
+      document.body.appendChild(s); setTimeout(function(el){ el.remove(); }, 1100, s);
+    }
+  }
+  function guardar(e) { brillo(e); setTimeout(function(){ window.print(); }, 700); }
+</script>
+</body>
+</html>
